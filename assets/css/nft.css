@@ -65,7 +65,8 @@ body {
 .img:hover .overlay .eye {
   opacity: 1;
 }
-h1 {
+a {
+  all: unset;
   color: #ffffff;
   font-weight: 800;
   font-size: 22px;
@@ -73,8 +74,8 @@ h1 {
   margin-bottom: 16px;
   cursor: pointer;
 }
-h1:hover{
-  color: #00FFF8;
+a:hover {
+  color: #00fff8;
   font-weight: 600;
 }
 p {
@@ -107,15 +108,18 @@ p {
   font-weight: 400;
   font-size: 16px;
   line-height: 33px;
-}
-.avatar span:nth-child(2) {
   color: #8bacd9;
   margin-left: 16px;
 }
-.avatar span:nth-child(3) {
-  color: white;
+.avatar a {
+  all: unset;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 33px;
+   color: white;
   margin-left: 5px;
+  cursor: pointer;
 }
-.avatar span:nth-child(3):hover {
+.avatar a:hover {
   color: cyan;
 }
